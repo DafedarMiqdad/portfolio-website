@@ -246,7 +246,31 @@ body {
    ABOUT SECTION
    =================================== */
 .about-content {
-    max-width: 800px;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xl);
+    max-width: 1000px;
+}
+
+.about-text-container {
+    flex: 1;
+}
+
+.about-image-container {
+    flex: 0 0 300px;
+    position: relative;
+}
+
+.about-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform var(--transition-medium);
+}
+
+.about-image:hover {
+    transform: translateY(-5px);
 }
 
 .about-text {
@@ -254,6 +278,20 @@ body {
     line-height: 1.8;
     color: var(--color-dark-grey);
     margin-bottom: var(--spacing-md);
+}
+
+@media (max-width: 768px) {
+    .about-content {
+        flex-direction: column-reverse;
+        gap: var(--spacing-lg);
+    }
+
+    .about-image-container {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
 }
 
 /* ===================================
