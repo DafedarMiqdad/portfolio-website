@@ -344,3 +344,48 @@ const debouncedScroll = debounce(() => {
 }, 10);
 
 window.addEventListener('scroll', debouncedScroll);
+
+// ===================================
+// SCROLL ANIMATIONS FOR SECTIONS
+// ===================================
+
+const scrollAnimateElements = document.querySelectorAll('.scroll-animate');
+
+const scrollAnimateObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+        }
+    });
+}, {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+});
+
+scrollAnimateElements.forEach(element => {
+    scrollAnimateObserver.observe(element);
+});
+
+// ===================================
+// BACK TO TOP BUTTON
+// ===================================
+
+const backToTopButton = document.getElementById('backToTop');
+
+window.addEventListener('scroll', () => {
+    if (window.pageYOffset > 300) {
+        backToTopButton.classList.add('visible');
+    } else {
+        backToTopButton.classList.remove('visible');
+    }
+});
+
+if (backToTopButton) {
+    backToTopButton.addEventListener('click', (e) => {
+        e.preventDefault();
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+}
