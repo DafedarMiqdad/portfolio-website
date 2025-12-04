@@ -39,12 +39,6 @@ Professional portfolio website for Miqdad Dafedar - Organic Chemistry Researcher
 - Modify color scheme in `styles.css` (CSS custom properties in `:root`)
 - Adjust animation parameters in `script.js`
 
-## Contact
-
-**Miqdad Dafedar**
-- Email: Dafedarmiqdad@gmail.com
-- Phone: +91 78881 91720
-- LinkedIn: [linkedin.com/in/miqdad-dafedar](https://www.linkedin.com/in/miqdad-dafedar)
 
 ## License
 
