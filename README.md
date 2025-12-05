@@ -1,5 +1,7 @@
 # Portfolio Website
 
+**Version 1.1.0**
+
 Professional portfolio website for Miqdad Dafedar - Organic Chemistry Researcher
 
 ## Features
@@ -7,6 +9,7 @@ Professional portfolio website for Miqdad Dafedar - Organic Chemistry Researcher
 - **Minimalist Design**: Clean, professional aesthetic with warm matte color palette (#FDFBF9)
 - **3D Molecular Animation**: Interactive Three.js background animation in hero section
 - **Letter-by-Letter Name Animation**: Elegant entrance animation for the greeting
+- **Glassmorphism Skills Section**: Premium frosted glass cards with hover animations
 - **Responsive Layout**: Mobile-friendly design that works on all devices
 - **Smooth Animations**: Subtle fade-in effects and hover interactions throughout
 
@@ -16,7 +19,7 @@ Professional portfolio website for Miqdad Dafedar - Organic Chemistry Researcher
 2. **About**: Professional summary and research focus
 3. **Experience**: 5 detailed pharmaceutical research projects
 4. **Academic**: Education credentials from SPPU with research projects
-5. **Skills**: Technical, research, and software skills
+5. **Skills**: Glassmorphism cards with gradient icons and animated effects
 6. **Contact**: Email, phone, and LinkedIn information
 
 ## Technologies Used
